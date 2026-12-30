@@ -1,3 +1,4 @@
+#Implement GitHub Actions Maven build and artifact upload
 #Java project with integration of Database
 
 Goal: The purpose of this project is to test java application connectivity with AWS RDS(MySQL)
